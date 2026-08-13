@@ -57,5 +57,5 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=transparent&hide_border=true&title_color=3382ed&text_color=ffffff&icon_color=3382ed&bg_color=0d1117" alt="Top Languages" width="60%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/? username=YOUR_GITHUB_USERNAME&layout=compact&theme=transparent&hide_border=true&title_color=3382ed&text_color=ffffff&icon_color=3382ed&bg_color=0d1117" alt="Top Languages" width="60%" />
 </p>
