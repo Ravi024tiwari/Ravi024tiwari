@@ -29,7 +29,7 @@
 - 🌱 I’m currently exploring autonomous AI agents using **LangChain** and **LangGraph**, alongside academic preparations in AI and Digital Image Processing.
 - ⚙️ I strongly prefer **TypeScript** for production-level development and enjoy crafting clean, modern UIs with smooth micro-interactions.
 - 🏆 I actively solve algorithmic challenges and deep dive into data structures using **C++**.
-- 📫 How to reach me: **[Your Email Address]**
+- 📫 How to reach me: **raviashoktiwari9559@gmail.com**
 
 ---
 
